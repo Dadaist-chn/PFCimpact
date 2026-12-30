@@ -13,6 +13,7 @@ Data, test programs and analysis scripts for the study
 | `dataset/User_Feedback_Survey.xlsx` | Questionnaire ratings on five-point scales for both conditions. The column `Altitude` holds the attitude item |
 | `2-back.html`, `flanker.html`, `Stroop.html` | Cognitive tests, built from PsyToolkit |
 | `AnalyzeCognition.ipynb`, `AnalyzeSurvey.ipynb`, `AnalyzeIAQ.ipynb` | Analysis notebooks |
+| `TSO validation/` | FCR-N validation test data (step, sine and linearity tests) and the notebook for the plots in the appendix of the paper |
 | `Ethic documents/` | Ethics application, information sheet, privacy notice, consent form template and recruitment advertisement (Aalto University Ethics Committee, ETHICS-000184) |
 
 ## Participant data
